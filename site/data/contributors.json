@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repo": "Quasynvo/Quasnooze",
-  "totalPrs": 292,
+  "totalPrs": 364,
   "authors": [
     {
       "login": "RANJITHROSAN17",
@@ -9,7 +9,7 @@
       "isBot": false,
       "profile": "https://github.com/RANJITHROSAN17",
       "avatar": "https://github.com/RANJITHROSAN17.png?size=112",
-      "prs": 241
+      "prs": 298
     },
     {
       "login": "dependabot",
@@ -20,12 +20,28 @@
       "prs": 13
     },
     {
+      "login": "gogobi-projects",
+      "display": "gogobi-projects",
+      "isBot": false,
+      "profile": "https://github.com/gogobi-projects",
+      "avatar": "https://github.com/gogobi-projects.png?size=112",
+      "prs": 6
+    },
+    {
       "login": "kaitoayohama1",
       "display": "kaitoayohama1",
       "isBot": false,
       "profile": "https://github.com/kaitoayohama1",
       "avatar": "https://github.com/kaitoayohama1.png?size=112",
       "prs": 6
+    },
+    {
+      "login": "iamyakay",
+      "display": "iamyakay",
+      "isBot": false,
+      "profile": "https://github.com/iamyakay",
+      "avatar": "https://github.com/iamyakay.png?size=112",
+      "prs": 5
     },
     {
       "login": "AndreIsraelAO",
@@ -36,12 +52,20 @@
       "prs": 4
     },
     {
-      "login": "iamyakay",
-      "display": "iamyakay",
+      "login": "ui-gaurav",
+      "display": "ui-gaurav",
       "isBot": false,
-      "profile": "https://github.com/iamyakay",
-      "avatar": "https://github.com/iamyakay.png?size=112",
-      "prs": 3
+      "profile": "https://github.com/ui-gaurav",
+      "avatar": "https://github.com/ui-gaurav.png?size=112",
+      "prs": 4
+    },
+    {
+      "login": "ui-manshi",
+      "display": "ui-manshi",
+      "isBot": false,
+      "profile": "https://github.com/ui-manshi",
+      "avatar": "https://github.com/ui-manshi.png?size=112",
+      "prs": 4
     },
     {
       "login": "jay23606",
@@ -52,12 +76,12 @@
       "prs": 3
     },
     {
-      "login": "ui-gaurav",
-      "display": "ui-gaurav",
+      "login": "anaydev29",
+      "display": "anaydev29",
       "isBot": false,
-      "profile": "https://github.com/ui-gaurav",
-      "avatar": "https://github.com/ui-gaurav.png?size=112",
-      "prs": 3
+      "profile": "https://github.com/anaydev29",
+      "avatar": "https://github.com/anaydev29.png?size=112",
+      "prs": 2
     },
     {
       "login": "Faizan-Ahmed07",
@@ -92,11 +116,11 @@
       "prs": 2
     },
     {
-      "login": "anaydev29",
-      "display": "anaydev29",
+      "login": "GudavalliAchyuth",
+      "display": "GudavalliAchyuth",
       "isBot": false,
-      "profile": "https://github.com/anaydev29",
-      "avatar": "https://github.com/anaydev29.png?size=112",
+      "profile": "https://github.com/GudavalliAchyuth",
+      "avatar": "https://github.com/GudavalliAchyuth.png?size=112",
       "prs": 1
     },
     {
@@ -121,6 +145,14 @@
       "isBot": false,
       "profile": "https://github.com/onlykushalll",
       "avatar": "https://github.com/onlykushalll.png?size=112",
+      "prs": 1
+    },
+    {
+      "login": "rajatkolhapure",
+      "display": "rajatkolhapure",
+      "isBot": false,
+      "profile": "https://github.com/rajatkolhapure",
+      "avatar": "https://github.com/rajatkolhapure.png?size=112",
       "prs": 1
     },
     {
@@ -161,14 +193,6 @@
       "isBot": false,
       "profile": "https://github.com/techkayacodes",
       "avatar": "https://github.com/techkayacodes.png?size=112",
-      "prs": 1
-    },
-    {
-      "login": "ui-manshi",
-      "display": "ui-manshi",
-      "isBot": false,
-      "profile": "https://github.com/ui-manshi",
-      "avatar": "https://github.com/ui-manshi.png?size=112",
       "prs": 1
     },
     {
